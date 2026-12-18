@@ -1,0 +1,24 @@
+PHOTOGRAPHIES DE RÉFÉRENCE – GROUPE BA AUTOMOBILE
+
+Les photographies des pages Vitres teintées, Wrap automobile et Powder coat sont des exemples visuels externes, et non des réalisations de Groupe BA. Elles proviennent de Pexels; vérifier les conditions actuelles de la licence avant toute utilisation commerciale prolongée et conserver les crédits.
+
+Vitres teintées :
+- Bulat843, https://www.pexels.com/photo/man-installing-tinted-window-film-on-car-31154212/
+- Luke Miller, https://www.pexels.com/photo/sleek-black-car-with-tinted-windows-and-sporty-design-29807870/
+
+Wrap automobile :
+- Auto Records, https://www.pexels.com/photo/a-man-wrapping-a-car-hood-10126665/
+- Auto Records, https://www.pexels.com/photo/a-person-wrapping-a-hood-10126663/
+- Auto Records, https://www.pexels.com/photo/a-man-putting-on-a-blue-sticker-on-the-car-door-10162528/
+
+Powder coat :
+- Full Blown Coatings, https://www.pexels.com/photo/industrial-powder-coating-process-in-workshop-36184235/
+- Giovanni Spoletini, https://www.pexels.com/photo/set-of-four-black-alloy-wheels-on-concrete-surface-37091330/
+
+IMPORTANT : ces visuels ne doivent jamais être présentés comme des travaux réalisés par Groupe BA ou ses partenaires. Les pages les identifient comme exemples photographiques de référence.
+
+DÉPLOIEMENT
+Remplacer les fichiers du dépôt GitHub Pages par le contenu du dossier. Tous les fichiers sont au même niveau, à la racine du dépôt. Les pages de service sont statiques et fonctionnent sans base de données; le formulaire prépare un courriel et nécessite CONTACT_EMAIL dans config.js. L'inventaire Supabase existant reste dépendant de la configuration de votre projet Supabase.
+
+Déverrouillage : https://www.pexels.com/photo/locksmith-lockpicking-a-car-17124739/
+Boost : https://www.pexels.com/photo/shot-of-a-man-fixing-a-car-5572275/

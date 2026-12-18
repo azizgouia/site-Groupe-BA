@@ -1,0 +1,51 @@
+GROUPE BA AUTOMOBILE INC. — SITE REFONDU + INVENTAIRE ADMINISTRABLE
+
+CONTENU
+- index.html : nouvelle page d'accueil, inventaire dynamique, services, financement et formulaire de contact.
+- styles.css : identité marine et or (style de la maquette), partagée par l'accueil, les pages de services et l'administration. Responsive ordinateur et téléphone.
+- vus.jpg, berline.jpg, compacte.jpg, service-*.jpg : photos des catégories et des services (à remplacer par vos vraies photos, en gardant les mêmes noms).
+- boost.html, deverrouillage.html, vitres-teintees.html, powder-coating.html, wrap-automobile.html, services.css : pages de services.
+- logo-groupe-ba.png (logo original) et logo-groupe-ba-blanc.png (version claire pour le fond marine).
+- admin.html : espace privé de gestion de l'inventaire.
+- config.js : URL et clé publique Supabase à configurer.
+- supabase-setup.sql : tables, stockage photo et règles de sécurité.
+- logo-ba.png : logo Groupe BA fourni, fond blanc retiré.
+
+AVANT DE PUBLIER
+Le site statique peut être publié sur GitHub Pages gratuitement. Pour que les véhicules et les photos soient gérés en ligne depuis admin.html, un projet Supabase doit être créé et configuré. La base de données n'est pas préconfigurée car elle doit appartenir au propriétaire du concessionnaire.
+
+1) CONFIGURER SUPABASE
+- Créez un projet sur https://supabase.com.
+- Ouvrez SQL Editor > New query.
+- Copiez tout le fichier supabase-setup.sql et exécutez-le.
+- Authentication > Users : créez votre utilisateur administrateur.
+- Désactivez les inscriptions publiques. Ne partagez pas votre compte admin.
+
+2) CONNECTER LE SITE
+- Dans Supabase, ouvrez Project Settings > API.
+- Copiez Project URL et la clé publique anon/publishable.
+- Ouvrez config.js et remplacez les deux valeurs d'exemple.
+- Ajoutez votre adresse courriel dans CONTACT_EMAIL pour recevoir les demandes préparées par le formulaire.
+- N'utilisez JAMAIS la clé service_role/secret dans le navigateur.
+
+3) PUBLIER SUR GITHUB PAGES
+- Téléchargez et décompressez ce ZIP.
+- Ouvrez le dépôt https://github.com/azizgouia/site-Groupe-BA.
+- Téléversez TOUS les fichiers du dossier (ils sont tous au même niveau, sans sous-dossier) à la racine du dépôt (index.html doit être à la racine).
+- Remplacez les anciens fichiers et validez avec Commit changes.
+- Attendez le déploiement GitHub Pages.
+Site public : https://azizgouia.github.io/site-Groupe-BA/
+Administration : https://azizgouia.github.io/site-Groupe-BA/admin.html
+
+UTILISER L'INVENTAIRE
+- Ouvrez admin.html et connectez-vous avec le compte créé dans Supabase.
+- Ajoutez année, marque, modèle, prix, kilométrage, catégorie, transmission, carburant, traction et photos.
+- Le statut « Disponible » rend le véhicule visible sur le site public.
+- « Vendu » ou « Brouillon » le masque de l'inventaire public.
+- Vous pouvez modifier les informations et gérer les photos dans l'administration.
+
+À SAVOIR
+- Aucun téléphone, courriel ou adresse n'a été inventé. Le formulaire de contact prépare un courriel, mais l'adresse du concessionnaire devra être ajoutée pour que l'envoi soit dirigé automatiquement vers votre boîte.
+- Les images d'ambiance utilisent des images distantes Unsplash. Les photos de véhicules réels doivent être ajoutées depuis l'administration.
+- L'inventaire ne peut afficher vos vrais véhicules qu'après la configuration Supabase et leur ajout dans admin.html.
+- La clé publique Supabase est prévue pour le navigateur et protégée par les politiques RLS du SQL. Gardez les inscriptions publiques désactivées.

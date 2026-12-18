@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a1a30">
+  <meta name="description" content="Groupe BA Automobile inc. — véhicules d'occasion, services automobiles et solutions de financement à Montréal et sur la Rive-Nord.">
+  <title>Groupe BA Automobile inc. | Véhicules d'occasion</title>
+  <link rel="icon" href="logo-ba.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#accueil" aria-label="Groupe BA Automobile, accueil">
+        <img src="logo-groupe-ba-blanc.png" alt="Groupe BA Automobile inc.">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="#inventaire">Inventaire</a>
+        <a href="#services">Services</a>
+        <a href="#financement">Financement</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg" role="img" aria-label="Véhicule devant un concessionnaire"></div>
+      <div class="container hero-inner">
+        <h1>Le bon véhicule.<span>Le bon choix.</span></h1>
+        <div class="hero-rule"></div>
+        <p>Découvrez notre sélection de véhicules d'occasion.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#inventaire">Voir l'inventaire <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="#contact">Nous joindre <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVENTAIRE -->
+    <section class="section featured" id="inventaire">
+      <div class="container">
+        <div class="section-title"><h2>Nos véhicules en vedette</h2></div>
+
+        <form class="search-bar" id="searchForm" aria-label="Rechercher un véhicule">
+          <label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14l2-5a2 2 0 011.9-1.4h10.2A2 2 0 0119 9l2 5v4h-3v-1.5H6V18H3z"/><circle cx="7.5" cy="14" r="1"/><circle cx="16.5" cy="14" r="1"/></svg>
+            <select id="fMake" aria-label="Marque"><option value="">Marque</option></select>
+          </label>
+          <label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15l2-4 3-2h9l4 3 2 1v3h-3a2.5 2.5 0 00-5 0H9a2.5 2.5 0 00-5 0H2z"/></svg>
+            <select id="fModel" aria-label="Modèle"><option value="">Modèle</option></select>
+          </label>
+          <label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M16.5 7.5C16 6 14.4 5 12 5c-2.5 0-4 1.1-4 3s1.5 2.7 4 3.2 4 1.3 4 3.3-1.6 3.5-4 3.5c-2.5 0-4.2-1.1-4.6-2.8"/></svg>
+            <select id="fBudget" aria-label="Budget">
+              <option value="">Budget</option>
+              <option value="0-10000">Moins de 10 000 $</option>
+              <option value="10000-20000">10 000 $ – 20 000 $</option>
+              <option value="20000-30000">20 000 $ – 30 000 $</option>
+              <option value="30000-999999">30 000 $ et plus</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Rechercher</button>
+        </form>
+
+        <div class="cat-grid" id="catGrid">
+          <button type="button" class="cat-card" data-cat="VUS"><img src="vus.jpg" alt="VUS d'occasion" loading="lazy"><span class="cat-label">VUS</span></button>
+          <button type="button" class="cat-card" data-cat="Berline"><img src="berline.jpg" alt="Berline d'occasion" loading="lazy"><span class="cat-label">Berline</span></button>
+          <button type="button" class="cat-card" data-cat="Compacte"><img src="compacte.jpg" alt="Compacte d'occasion" loading="lazy"><span class="cat-label">Compacte</span></button>
+        </div>
+
+        <div class="vehicle-wrap" id="vehicleWrap" hidden>
+          <h3 id="vehicleHeading">Véhicules disponibles</h3>
+          <div class="vehicle-grid" id="vehicleGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services on-dark" id="services">
+      <div class="container">
+        <div class="section-title"><h2>Nos services automobiles</h2></div>
+        <div class="service-grid">
+          <a class="service-card" href="vitres-teintees.html">
+            <img src="service-vitres.jpg" alt="Véhicule avec vitres teintées" loading="lazy">
+            <div class="service-body">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5v8l-9 4-9-4z"/><path d="M3 9l9 4 9-4M12 13v8"/></svg>
+              <h3>Vitres teintées</h3>
+            </div>
+          </a>
+          <a class="service-card" href="wrap-automobile.html">
+            <img src="service-wrap.jpg" alt="Application d'un film vinyle sur une carrosserie" loading="lazy">
+            <div class="service-body">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
+              <h3>Wrap automobile</h3>
+            </div>
+          </a>
+          <a class="service-card" href="powder-coating.html">
+            <img src="service-powder.jpg" alt="Jante automobile en cours de rénovation" loading="lazy">
+            <div class="service-body">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M12 14.5V21M3 12h6.5M14.5 12H21M5.6 5.6l4.6 4.6M13.8 13.8l4.6 4.6M18.4 5.6l-4.6 4.6M10.2 13.8l-4.6 4.6"/></svg>
+              <h3>Powder coat<br>de jantes</h3>
+            </div>
+          </a>
+          <a class="service-card" href="deverrouillage.html">
+            <img src="service-deverrouillage.jpg" alt="Intervention de déverrouillage automobile" loading="lazy">
+            <div class="service-body">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+              <h3>Déverrouillage automobile<small>Montréal et Rive-Nord</small></h3>
+            </div>
+          </a>
+          <a class="service-card" href="boost.html">
+            <img src="service-boost.jpg" alt="Batterie automobile et assistance au démarrage" loading="lazy">
+            <div class="service-body">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+              <h3>Boost / Survoltage<small>Montréal et Rive-Nord</small></h3>
+            </div>
+          </a>
+        </div>
+        <p class="service-note">La disponibilité, les modalités et les prix sont confirmés lors de la demande.</p>
+      </div>
+    </section>
+
+    <!-- FINANCEMENT -->
+    <section class="finance" id="financement">
+      <div class="finance-bg" aria-hidden="true"></div>
+      <div class="container finance-inner">
+        <svg class="finance-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 28l10-8 12 3 8-3 10 6"/><path d="M60 28L50 20l-6-1"/><path d="M14 20L4 28l14 14c2 2 5 2 7 0"/><path d="M50 20l10 8-14 14c-2 2-5 2-7 0"/><path d="M25 42l4 4c2 2 5 2 7 0l2-2"/><path d="M34 31l-8 8c-1 1-1 3 0 4l4 4"/></svg>
+        <div class="finance-text">
+          <h2>Financement facile et rapide</h2>
+          <p>Des solutions adaptées à votre véhicule et à votre budget.</p>
+        </div>
+        <a class="btn btn-gold" href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section about" id="apropos">
+      <div class="container">
+        <div class="section-title"><h2>Notre engagement</h2></div>
+        <div class="about-grid">
+          <article class="about-card"><div class="num">01 / CONSEIL</div><h3>Un choix réfléchi</h3><p>Nous prenons le temps de comprendre vos besoins afin de vous orienter vers un véhicule qui vous convient.</p></article>
+          <article class="about-card"><div class="num">02 / TRANSPARENCE</div><h3>Des informations claires</h3><p>Les caractéristiques, les conditions de vente et les informations disponibles sur le véhicule sont présentées clairement.</p></article>
+          <article class="about-card"><div class="num">03 / ACCOMPAGNEMENT</div><h3>Un service humain</h3><p>Vous êtes accompagné à chaque étape pour avancer avec confiance et obtenir des réponses à vos questions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <h2>Parlons de votre prochain véhicule.</h2>
+          <div class="gold-rule"></div>
+          <p>Une question sur un véhicule, un échange ou une solution de financement? Faites-nous parvenir votre demande. Notre équipe pourra vous répondre.</p>
+          <p style="margin-top:22px"><a class="btn btn-navy" href="tel:5144647633">Appelez-nous : 514 464-7633</a></p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="field"><label for="name">Nom complet</label><input id="name" name="name" autocomplete="name" required placeholder="Votre nom"></div>
+          <div class="field"><label for="reply">Téléphone ou courriel</label><input id="reply" name="reply" required placeholder="Vos coordonnées"></div>
+          <div class="field"><label for="subject">Sujet de votre demande</label><select id="subject" name="subject"><option>Information sur un véhicule</option><option>Recherche d'un véhicule</option><option>Échange de véhicule</option><option>Financement</option><option>Autre demande</option></select></div>
+          <div class="field"><label for="message">Votre message</label><textarea id="message" name="message" required placeholder="Comment pouvons-nous vous aider?"></textarea></div>
+          <button class="btn btn-gold" type="submit">Préparer mon message</button>
+          <p class="fineprint">Votre application de courriel s'ouvrira afin que vous puissiez vérifier et envoyer votre demande.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="logo" href="#accueil" aria-label="Groupe BA Automobile, accueil"><img src="logo-groupe-ba-blanc.png" alt="Groupe BA Automobile inc."></a>
+        <p class="footer-tagline">Votre satisfaction, notre priorité.</p>
+        <nav class="footer-links" aria-label="Navigation de pied de page">
+          <a href="#accueil">Accueil</a><a href="#inventaire">Inventaire</a><a href="#services">Services</a><a href="#financement">Financement</a><a href="#apropos">À propos</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-legal">
+        <span><strong>Permis OPC :</strong> 2111948-1 &nbsp;·&nbsp; <strong>TPS :</strong> 754043578 RT0001 &nbsp;·&nbsp; <strong>TVQ :</strong> 1234161527 TQ0001</span>
+        <span>© <span id="year"></span> Groupe BA Automobile inc. · Commerçant de véhicules routiers</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Menu mobile */
+    const nav = document.getElementById('nav'), toggle = document.getElementById('menuToggle');
+    toggle.addEventListener('click', () => { const o = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', o); });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }));
+
+    /* Formulaire de contact */
+    const CFG = window.GB_CONFIG || {};
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const d = new FormData(this);
+      const subject = 'Demande - Groupe BA Automobile inc. : ' + d.get('subject');
+      const body = `Nom : ${d.get('name')}\nTéléphone ou courriel : ${d.get('reply')}\nSujet : ${d.get('subject')}\n\nMessage :\n${d.get('message')}`;
+      const to = (CFG.CONTACT_EMAIL || '').trim() || 'info@groupebaauto.ca';
+      window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+
+    /* Inventaire dynamique (Supabase) — s'active seulement si config.js est rempli */
+    const fMake = document.getElementById('fMake'), fModel = document.getElementById('fModel'), fBudget = document.getElementById('fBudget');
+    const grid = document.getElementById('vehicleGrid'), wrap = document.getElementById('vehicleWrap'), heading = document.getElementById('vehicleHeading');
+    const cats = [...document.querySelectorAll('.cat-card')];
+    let vehicles = [], activeCat = '', loaded = false;
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const money = n => new Intl.NumberFormat('fr-CA', {style:'currency', currency:'CAD', maximumFractionDigits:0}).format(n);
+    const km = n => new Intl.NumberFormat('fr-CA').format(n) + ' km';
+    const configured = CFG.SUPABASE_URL && CFG.SUPABASE_ANON_KEY && !/VOTRE/.test(CFG.SUPABASE_URL + CFG.SUPABASE_ANON_KEY);
+
+    function fillSelect(sel, values, label) {
+      const cur = sel.value;
+      sel.innerHTML = `<option value="">${label}</option>` + values.map(v => `<option>${esc(v)}</option>`).join('');
+      if (values.includes(cur)) sel.value = cur;
+    }
+    function refreshFilters() {
+      fillSelect(fMake, [...new Set(vehicles.map(v => v.make))].sort(), 'Marque');
+      const pool = fMake.value ? vehicles.filter(v => v.make === fMake.value) : vehicles;
+      fillSelect(fModel, [...new Set(pool.map(v => v.model))].sort(), 'Modèle');
+    }
+    function render() {
+      const [min, max] = fBudget.value ? fBudget.value.split('-').map(Number) : [0, Infinity];
+      const list = vehicles.filter(v =>
+        (!activeCat || v.category === activeCat) && (!fMake.value || v.make === fMake.value) && (!fModel.value || v.model === fModel.value) &&
+        (!fBudget.value || (v.price != null && v.price >= min && v.price < max)));
+      wrap.hidden = false;
+      heading.textContent = activeCat ? `${activeCat} disponibles` : 'Véhicules disponibles';
+      if (!list.length) {
+        grid.innerHTML = `<div class="inv-note">Aucun véhicule ne correspond à ces critères pour le moment. <a href="#contact">Dites-nous ce que vous cherchez</a> et nous le trouverons pour vous.</div>`;
+        return;
+      }
+      grid.innerHTML = list.map(v => {
+        const photo = (v.photos || [])[0];
+        const chips = [v.kilometres != null && km(v.kilometres), v.transmission, v.fuel, v.drivetrain, v.category].filter(Boolean).map(c => `<span>${esc(c)}</span>`).join('');
+        return `<article class="vehicle-card"><div class="vehicle-photo">${photo ? `<img src="${esc(photo)}" alt="${esc(v.year + ' ' + v.make + ' ' + v.model)}" loading="lazy">` : ''}<span class="tag">${esc(v.category || 'Occasion')}</span></div>
+          <div class="vehicle-info"><div class="vehicle-title"><h4>${esc(v.year)} ${esc(v.make)} ${esc(v.model)}</h4><b>${v.price != null ? money(v.price) : 'Sur demande'}</b></div>
+          <p>${esc(v.trim || '')}${v.description ? (v.trim ? ' — ' : '') + esc(v.description.slice(0, 110)) + (v.description.length > 110 ? '…' : '') : ''}</p>
+          <div class="chips">${chips}</div><a class="vehicle-link" href="#contact">Demander des informations →</a></div></article>`;
+      }).join('');
+    }
+    async function loadVehicles() {
+      if (!configured) return;
+      try {
+        const r = await fetch(`${CFG.SUPABASE_URL}/rest/v1/vehicles?status=eq.available&select=*&order=created_at.desc`, {headers: CFG.SUPABASE_ANON_KEY.startsWith('sb_') ? {apikey:CFG.SUPABASE_ANON_KEY} : {apikey:CFG.SUPABASE_ANON_KEY, Authorization:'Bearer ' + CFG.SUPABASE_ANON_KEY}});
+        if (!r.ok) throw new Error(r.status);
+        vehicles = await r.json(); loaded = true;
+        refreshFilters(); if (vehicles.length) render();
+      } catch (err) { console.warn('Inventaire indisponible', err); }
+    }
+    function noInventory() {
+      wrap.hidden = false; heading.textContent = 'Véhicules disponibles';
+      grid.innerHTML = `<div class="inv-note">Notre inventaire en ligne est en cours de mise à jour. <a href="#contact">Contactez-nous</a> avec le modèle, l'année ou le budget recherché.</div>`;
+    }
+    cats.forEach(c => c.addEventListener('click', () => {
+      activeCat = activeCat === c.dataset.cat ? '' : c.dataset.cat;
+      cats.forEach(x => x.classList.toggle('active', x.dataset.cat === activeCat));
+      if (loaded && vehicles.length) render(); else noInventory();
+    }));
+    fMake.addEventListener('change', () => { fModel.value = ''; refreshFilters(); });
+    document.getElementById('searchForm').addEventListener('submit', e => { e.preventDefault(); (loaded && vehicles.length) ? render() : noInventory(); wrap.scrollIntoView({behavior:'smooth', block:'start'}); });
+    loadVehicles();
+
+    /* Lien actif dans le menu */
+    const links = [...nav.querySelectorAll('a')];
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id)); }), {rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('main > section[id]').forEach(s => io.observe(s));
+  </script>
+</body>
+</html>
